@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Functions Demo</title>
+</head>
+<body>
+
+    <h1>JavaScript Functions Example</h1>
+    <button onclick="runFunctions()">Run Functions</button>
+
+    <script>
+        function runFunctions() {
+
+            // 1. Predefined Function
+            alert("Welcome to JavaScript Functions Demo");
+
+            // 2. User-Defined Function
+            function greet() {
+                document.write("<p>Hello User!</p>");
+            }
+            greet();
+
+            // 3. Function with Parameters
+            function add(a, b) {
+                document.write("<p>Addition: " + (a + b) + "</p>");
+            }
+            add(10, 20);
+
+            // 4. Function with Return Value
+            function multiply(a, b) {
+                return a * b;
+            }
+            let result = multiply(5, 4);
+            document.write("<p>Multiplication: " + result + "</p>");
+
+            // 5. Anonymous Function
+            let anonymousFun = function() {
+                document.write("<p>Hello from Anonymous Function!</p>");
+            };
+            anonymousFun();
+
+            // 6. Arrow Function
+            const arrowFun = () => {
+                document.write("<p>Hello from Arrow Function!</p>");
+            };
+            arrowFun();
+        }
+    </script>
+
+</body>
+</html>
