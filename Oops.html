@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Class, Object and Constructor</title>
+</head>
+<body>
+
+<h2>Open Console to See the Output</h2>
+
+<script>
+    // Class
+    class Student {
+        // Constructor
+        constructor(name, age, contact) {
+            this.name = name;
+            this.age = age;
+            this.contact = contact;
+        }
+
+        // Method
+        display() {
+            console.log("Name: " + this.name);
+            console.log("Age: " + this.age);
+            console.log("Contact: " + this.contact);
+        }
+    }
+
+    // Object
+    let student1 = new Student("Bhagyashri", 22, "9699967342");
+    let student2 = new Student("Neha", 21, "9322856290");
+    let student3 = new Student("shweta", 22, "9325426754");
+    // Display Output in Console
+    student1.display();
+    student2.display();
+    student3.display();
+</script>
+
+</body>
+</html>
